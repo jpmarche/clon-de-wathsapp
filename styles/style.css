@@ -1,0 +1,21 @@
+:root{
+    --white: #ffffff;
+    --background-green: #099268 ;
+    --button-green: #2dca7a;
+    --message-green: #dcf8c6;
+    --grey-300: #fefff5;
+    --grey-500: #dedee0;
+    --grey-600: #9f9fa1;
+    --grey-700: #121b22;
+    --grey-800: #0d1919;
+    --black:#000000;
+    --primary-font: "Roboto", sans-serif;
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: var(--primary-font);
+}
+
