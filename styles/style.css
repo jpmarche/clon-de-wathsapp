@@ -5,6 +5,7 @@
     --button-green: #2dca7a;
     --message-green: #dcf8c6;
     --grey-300: #fefff5;
+    --grey-400: #fefff5da;
     --grey-500: #dedee0;
     --grey-600: #9f9fa1;
     --grey-700: #121b22;
@@ -21,15 +22,15 @@
 }
 
 body{
-    background-color: var(--background-green);
-    padding:40px
+    background: linear-gradient(90deg,var(--background-green), var(--button-green)) ;
+    padding:40px;
 }
 
 /* app */
 .app{    
     background-color: var(--white);
     display: grid;
-    grid-template-columns: 420px 1fr;
+    grid-template-columns: 480px 1fr;
     max-width:1400px;
     height:90vh;
     margin:auto;
@@ -43,6 +44,7 @@ body{
 .aside{
     background-color: var(--grey-700);
     color: var(--white);
+    overflow-y: auto;
 }
 
 /* aside-header */
@@ -59,8 +61,14 @@ body{
     font-size: 18px;
 }
 .profile img{
-    width: 50px;
+    width: 80px;
+    height: 60px;
     border-radius: 50%;
+    cursor: pointer;
+}
+.profile img:hover{
+    transform: scale(1.4);
+    
 }
 .icons{
     display: flex;
@@ -126,3 +134,107 @@ body{
     font-size: 24px;
     font-weight: bold;
 }
+
+/* panel de chat */
+.chat-panel{
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+}
+.chat-header{
+    display: flex;
+    align-items: center;
+    background-color: var(--grey-300);
+    border-bottom: 1px solid var(--grey-500);
+    padding: 20px;
+}
+.chat-header img{
+    width: 65px;
+    border-radius: 50%;
+}
+.chat-header p{
+    opacity: .3;
+}
+.messages{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow-y: auto;
+}
+.message{
+    background-color: var(--grey-300);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.238);
+    padding: 20px;
+    width: 60%;
+    margin: 20px;
+}
+.message--green{
+    background-color: var(--message-green);
+    align-self: end;
+}
+
+.message .time {
+  color: var(--grey-700);
+  font-size: 14px;
+  margin-top: 10px;
+  text-align: end;
+  opacity: .4;
+}
+
+/* footer */
+
+footer{
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    align-items: center;
+    background-color: var(--grey-500);
+    padding: 10px;
+}
+form{
+    display: flex;
+    align-items: center;
+    gap:15px
+}
+.attach button{
+    width: 35px;
+    background-color:var(--grey-500) ;
+    border: none;
+    opacity: .3;
+    cursor: pointer;
+    transition: all .2s;
+}
+.attach button:hover{
+    opacity: 1;
+    transform:scale(1.1);
+}
+form textarea{
+    width:100%;
+    padding: 20px;
+    border-radius: 20px;
+    font-size: 20px;
+   border: none;
+    resize: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.238);
+    transition: all .1s;
+}
+form textarea:focus{
+    outline:4px solid var(--grey-600);
+    background-color: var(--grey-400);
+}
+.send button{
+    width: 60px;
+    background-color: var(--button-green);
+    border: none;
+    border-radius: 25px;
+    padding: 5px 15px;
+    color: var(--white);
+    transition: all .2s;
+    cursor: pointer;
+}
+.send button:hover{
+    background-color: var(--background-green);
+    outline: 5px solid var(--button-green);
+}
+
