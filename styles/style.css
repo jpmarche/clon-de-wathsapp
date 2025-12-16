@@ -238,3 +238,46 @@ form textarea:focus{
     outline: 5px solid var(--button-green);
 }
 
+/* responsive design */
+
+@media (max-width: 960px) {
+    aside{
+        display:none;
+    }
+    .app{
+        grid-template-columns: 1fr;
+    }
+    
+}
+@media (max-width:600px ) {
+    .app{
+        display: flex;
+        flex-direction: column;
+        
+    }
+    aside{
+        display: flex;
+        
+    }
+    .chats, form .input-chat{
+        display: none;
+    }
+    .aside-header{
+        flex-direction: column;
+        align-items: center;
+        margin:0 auto;
+        overflow: hidden;
+        height: auto;
+        
+     
+    }
+   .chat-panel{
+    width: auto;
+    overflow: auto;
+   }
+   @media (max-height:640px ) {
+       .chat-panel{
+        height:70%;
+       }
+   }
+}
