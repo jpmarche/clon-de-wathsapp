@@ -1,3 +1,4 @@
+/* variables globales */
 :root{
     --white: #ffffff;
     --background-green: #099268 ;
@@ -19,3 +20,109 @@
     font-family: var(--primary-font);
 }
 
+body{
+    background-color: var(--background-green);
+    padding:40px
+}
+
+/* app */
+.app{    
+    background-color: var(--white);
+    display: grid;
+    grid-template-columns: 420px 1fr;
+    max-width:1400px;
+    height:90vh;
+    margin:auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* aside */
+
+.aside{
+    background-color: var(--grey-700);
+    color: var(--white);
+}
+
+/* aside-header */
+
+.aside-header{
+    display:flex;
+    justify-content: space-between;
+     padding: 20px;
+}
+.profile{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    font-size: 18px;
+}
+.profile img{
+    width: 50px;
+    border-radius: 50%;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    
+}
+
+.button-aside{
+    width: 55px;
+    height: 55px;
+    background-color: var(--grey-700);
+    padding: 14px;
+    color: var(--grey-300);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform .2s;
+}
+.button-aside:hover{
+    background-color: var(--grey-600);
+  transform: translateY(-4px);
+}
+
+/* input-aside */
+
+.input-chat{
+    width: 95%;
+    padding: 12px;
+    margin:10px;
+    border-radius: 15px;
+    background-color: var(--grey-600);
+    outline: none;
+    color: var(--white);
+    font-size: 18px;
+}
+.input-chat:focus{
+    outline: 1px solid var(--grey-300);
+}
+
+/* chats-aside */
+
+.chat{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 20px;
+    margin: 10px 0;
+    transition: all .2s;
+}
+.chat:hover{
+    background-color: var(--grey-600);
+    border-left: 4px solid var(--button-green);
+}
+.chat img{
+    width: 65px;
+    border-radius: 50%;
+}
+.chat-text{
+    margin-left: 20px;
+    font-size: 20px;
+} 
+.chat-text h3{
+    font-size: 24px;
+    font-weight: bold;
+}
